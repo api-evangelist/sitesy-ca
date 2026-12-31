@@ -65,4 +65,123 @@
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
 Toronto and GTA Transit is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://sitesy.ca/
+
+**Areas:** Company
+
+## Toronto and GTA Transit on APIs.io
+
+Everything profiled for Toronto and GTA Transit is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/sitesy-ca/](https://apis.io/providers/sitesy-ca/)** — or go straight to one of the APIs or properties below.
+
+### APIs (13)
+
+- [Toronto and GTA Transit Dns Lookup API](https://apis.io/apis/sitesy-ca/sitesy-ca-dns-lookup-api/) — The Dns Lookup API from Toronto and GTA Transit, for dns lookup.
+- [Toronto and GTA Transit Domain Profile API](https://apis.io/apis/sitesy-ca/sitesy-ca-domain-profile-api/) — The Domain Profile API from Toronto and GTA Transit, for domain profile.
+- [Toronto and GTA Transit Feed Reader API](https://apis.io/apis/sitesy-ca/sitesy-ca-feed-reader-api/) — The Feed Reader API from Toronto and GTA Transit, for feed reader.
+- [Toronto and GTA Transit Health API](https://apis.io/apis/sitesy-ca/sitesy-ca-health-api/) — The Health API from Toronto and GTA Transit, for health.
+- [Toronto and GTA Transit Page Links API](https://apis.io/apis/sitesy-ca/sitesy-ca-page-links-api/) — The Page Links API from Toronto and GTA Transit, for page links.
+- [Toronto and GTA Transit Page Metadata API](https://apis.io/apis/sitesy-ca/sitesy-ca-page-metadata-api/) — The Page Metadata API from Toronto and GTA Transit, for page metadata.
+- [Toronto and GTA Transit Page Reader API](https://apis.io/apis/sitesy-ca/sitesy-ca-page-reader-api/) — The Page Reader API from Toronto and GTA Transit, for page reader.
+- [Toronto and GTA Transit Posture API](https://apis.io/apis/sitesy-ca/sitesy-ca-posture-api/) — The Posture API from Toronto and GTA Transit, for posture.
+- [Toronto and GTA Transit Redirect Trace API](https://apis.io/apis/sitesy-ca/sitesy-ca-redirect-trace-api/) — The Redirect Trace API from Toronto and GTA Transit, for redirect trace.
+- [Toronto and GTA Transit Site Check API](https://apis.io/apis/sitesy-ca/sitesy-ca-site-check-api/) — The Site Check API from Toronto and GTA Transit, for site check.
+- [Toronto and GTA Transit Site Intelligence API](https://apis.io/apis/sitesy-ca/sitesy-ca-site-intelligence-api/) — The Site Intelligence API from Toronto and GTA Transit, for site intelligence.
+- [Toronto and GTA Transit Sitemap API](https://apis.io/apis/sitesy-ca/sitesy-ca-sitemap-api/) — The Sitemap API from Toronto and GTA Transit, for sitemap.
+- [Toronto and GTA Transit Weather API](https://apis.io/apis/sitesy-ca/sitesy-ca-weather-api/) — The Weather API from Toronto and GTA Transit, for weather.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Toronto and GTA Transit Agentic Access](https://apis.io/agentic-access/sitesy-ca/sitesy-ca-agentic-access/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Toronto and GTA Transit API Rules](https://apis.io/rules/sitesy-ca/sitesy-ca-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Toronto and GTA Transit Domain Security](https://apis.io/security/sitesy-ca/sitesy-ca-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://sitesy.ca/)
+
+## API Evangelist rating
+
+**Kin Score 21.9** — emerging · rubric 0.46.0 · scored 2026-12-31
+
+| Facet | Score |
+|---|---|
+| Discoverability | 44.6 |
+| Contract quality | 43.1 |
+| Contract governance | 65.5 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 0.0 |
+| Access clarity | 0.0 |
+
+**Agent readiness 22.3** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+| Account Automation | na |
+
+**Regulatory alignment 6.9** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/sitesy-ca/](https://apis.io/providers/sitesy-ca/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Toronto and GTA Transit: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/sitesy-ca/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
